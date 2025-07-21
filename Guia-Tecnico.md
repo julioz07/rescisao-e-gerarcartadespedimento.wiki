@@ -53,11 +53,12 @@ A exportação utiliza `html2pdf.js`, que converte o DOM do componente `CartaRes
 
 O projeto pode ser facilmente hospedado com Vercel, Netlify ou GitHub Pages:
 
+```markdown
 ```bash
 npm run build
 
-```markdown
-Os ficheiros finais estarão em dist/.
+
+# Os ficheiros finais estarão em dist/.
 
 
 ---
