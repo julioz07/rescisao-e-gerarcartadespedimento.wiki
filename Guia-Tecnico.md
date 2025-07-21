@@ -56,6 +56,7 @@ O projeto pode ser facilmente hospedado com Vercel, Netlify ou GitHub Pages:
 ```bash
 npm run build
 
+```markdown
 Os ficheiros finais estarão em dist/.
 
 
@@ -63,7 +64,7 @@ Os ficheiros finais estarão em dist/.
 
 ### 🧮 `ExplicacaoCalculos.md`
 
-```markdown
+
 # 📊 Explicação dos Cálculos
 
 A aplicação executa simulações com base no **Código do Trabalho de Portugal**, em vigor à data do desenvolvimento (2024).
