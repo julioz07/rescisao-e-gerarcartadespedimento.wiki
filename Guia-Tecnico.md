@@ -58,12 +58,12 @@ O projeto pode ser facilmente hospedado com Vercel, Netlify ou GitHub Pages:
 npm run build
 
 
-# Os ficheiros finais estarão em dist/.
+Os ficheiros finais estarão em dist/.
 
 
 ---
 
-### 🧮 `ExplicacaoCalculos.md`
+## 🧮 `ExplicacaoCalculos.md`
 
 
 # 📊 Explicação dos Cálculos
