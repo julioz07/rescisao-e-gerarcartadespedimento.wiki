@@ -49,20 +49,6 @@ A exportação utiliza `html2pdf.js`, que converte o DOM do componente `CartaRes
 
 ---
 
-```markdown
-## 📦 Deployment
-
-O projeto pode ser facilmente hospedado com Vercel, Netlify ou GitHub Pages:
-
-```bash
-npm run build
-
-
-Os ficheiros finais estarão em dist/.
-
-
----
-
 ## 🧮 `ExplicacaoCalculos.md`
 
 
@@ -123,3 +109,18 @@ Fórmulas implementadas em `calculos.js`.
 ## ❗ Isenção de Responsabilidade
 
 A aplicação **não substitui um contabilista ou advogado**. Os valores simulados são indicativos.
+
+---
+
+## 📦 Deployment
+
+O projeto pode ser facilmente hospedado com Vercel, Netlify ou GitHub Pages:
+
+```bash
+npm run build
+
+
+Os ficheiros finais estarão em dist/.
+
+
+---
